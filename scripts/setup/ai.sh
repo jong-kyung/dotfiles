@@ -85,11 +85,6 @@ ai_prepare() {
   GITHUB_READY=false
   need node
   need gh
-  if ! has codegraph; then
-    installer https://raw.githubusercontent.com/colbymchenry/codegraph/main/install.sh /bin/sh
-  else
-    status EXISTS CodeGraph
-  fi
   extensions=$(gh extension list) || die 'Cannot list GitHub CLI extensions.'
   if printf '%s\n' "$extensions" | grep -E '(^|[[:space:]])github/gh-stack([[:space:]]|$)' >/dev/null; then
     status EXISTS gh-stack

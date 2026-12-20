@@ -1,9 +1,3 @@
-## Code navigation
-
-Prefer the official CodeGraph MCP tools for structural code exploration when a project has an index. Follow the server's current usage guidance. Use the CodeGraph CLI when MCP is unavailable.
-
-If no index exists, use ordinary file tools. Creating a project index with `codegraph init` is the user's decision. Use exact text search for literal messages, configuration keys, and files outside the index.
-
 ## Git policy
 
 Never rebase, amend, force push, reset hard, delete commits, or otherwise rewrite commit history unless the user explicitly asks for that exact operation.

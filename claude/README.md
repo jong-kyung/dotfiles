@@ -10,7 +10,6 @@ Run `./setup claude` from the repository root, or select `7` in the `./setup` me
 - `hooks/readonly-gh-api.ts`, registered for Bash PreToolUse events.
 - The Herdr Claude integration from `herdr integration install claude`, reinstalled when its status is not current.
 - ccstatusline with model, token, usage, and context indicators.
-- Official CodeGraph MCP in `~/.claude.json`, without automatic tool approval. Setup registers it with `claude mcp add-json` when it is missing and preserves an existing `codegraph` entry.
 
 Setup disables automatic commit/PR attribution, session links, and Remote Control at startup. It preserves unrelated JSON settings and hooks. It does not import model choices, experimental flags, memory settings, or permission consent from another machine.
 
@@ -18,7 +17,7 @@ Claude's built-in terminal notifications replace the custom notify hook. Setup r
 
 ## Verify
 
-Restart Claude Code, sign in, and check `/plugin` and `/mcp`.
+Restart Claude Code, sign in, and check `/plugin`.
 
 These commands pass synthetic inputs to the gh api guard without making GitHub requests:
 

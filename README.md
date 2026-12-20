@@ -51,7 +51,6 @@ The remaining items are managed by setup. Check them after it finishes.
 - [ ] Pi is installed with the packages in [pi.json](pi.json), the extensions in `pi/extensions`, and the skills in [skills.json](skills.json).
 - [ ] Claude Code is installed with the plugins in [claude.json](claude.json), its hooks, ccstatusline, and skills.
 - [ ] [AGENTS.md](AGENTS.md) is copied to `~/.pi/agent/AGENTS.md` and `~/.claude/CLAUDE.md`.
-- [ ] CodeGraph appears in `pi mcp list` and in Claude's `/mcp`.
 - [ ] You are signed in to Pi and Claude Code, and your models are selected.
 
 ## Stages
@@ -62,8 +61,8 @@ The remaining items are managed by setup. Check them after it finishes.
 ./setup git                  # Shared Git preferences and GPG pinentry
 ./setup ghostty              # Ghostty configuration
 ./setup herdr                # Herdr configuration and keybindings
-./setup pi                   # Pi packages, extensions, skills, Herdr integration, and CodeGraph MCP
-./setup claude               # Claude Code plugins, hooks, skills, Herdr integration, and CodeGraph MCP
+./setup pi                   # Pi packages, extensions, skills, and Herdr integration
+./setup claude               # Claude Code plugins, hooks, skills, and Herdr integration
 ./setup rex                  # Rex keybindings
 ./setup ai                   # Both Pi and Claude Code
 ```
@@ -96,15 +95,14 @@ Setup uses standard home-directory paths. Custom `PI_CODING_AGENT_DIR`, `CLAUDE_
 
 ## Manual steps
 
-- Remove unwanted legacy integrations yourself, including custom CodeGraph extensions and skills, old `gh-cli` skills, and `gh-cli@kit`. Setup preserves them.
+- Remove unwanted legacy integrations yourself, including old `gh-cli` skills and `gh-cli@kit`. Setup preserves them.
 - Configure your Git identity and signing with `git config --global`. Setup preserves those settings and existing includes; it does not create a separate identity file.
 - Prepare your signing key yourself. Restart an existing GPG agent with `gpgconf --kill gpg-agent` to apply pinentry changes.
 - Open a new terminal and restart Pi and Claude Code. Sign in and select your models.
-- Check CodeGraph with `pi mcp list` and Claude's `/mcp`. Run `codegraph init` yourself in each project you want to index.
 
 ## Updates
 
-Setup uses official installers for Vite+, Bun, Rust, Herdr, Oh My Zsh, Pi, Claude Code, and CodeGraph. It uses documented package-manager commands for the remaining tools, including Homebrew for Mole. Existing installations stay in place without automatic upgrades. Herdr agent integrations are the exception, because setup reinstalls them when `herdr integration status` does not report them as current. New installations use each official installer's stable release or default Git ref. Update tools separately through their package managers, such as `brew upgrade`, `vp update -g`, `herdr update`, `claude update`, and `gh skill update --all`. Use `pi update` for the Pi CLI and `pi update --extensions` for its packages.
+Setup uses official installers for Vite+, Bun, Rust, Herdr, Oh My Zsh, Pi, and Claude Code. It uses documented package-manager commands for the remaining tools, including Homebrew for Mole. Existing installations stay in place without automatic upgrades. Herdr agent integrations are the exception, because setup reinstalls them when `herdr integration status` does not report them as current. New installations use each official installer's stable release or default Git ref. Update tools separately through their package managers, such as `brew upgrade`, `vp update -g`, `herdr update`, `claude update`, and `gh skill update --all`. Use `pi update` for the Pi CLI and `pi update --extensions` for its packages.
 
 ## Local checks
 

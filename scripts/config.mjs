@@ -39,7 +39,6 @@ try {
         server.enabled = false;
       }
     }
-    servers.codegraph = { type: 'stdio', command: 'codegraph', args: ['serve', '--mcp'], exposure: 'direct' };
     config.mcpServers = servers;
   } else {
     throw new Error(`Unknown configuration: ${mode}`);

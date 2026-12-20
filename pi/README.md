@@ -15,7 +15,6 @@ The managed launcher lives at `~/.pi/agent/bin/pi`. Setup adds that directory to
 - A copy of the shared [AGENTS.md](../AGENTS.md).
 - Pi packages listed in [pi.json](../pi.json).
 - Skills listed in [skills.json](../skills.json).
-- Official CodeGraph MCP through Pi's built-in MCP support. Setup preserves existing custom CodeGraph resources.
 
 Existing model, provider, thinking, and theme preferences remain unchanged. On a new installation, choose your model after signing in.
 
@@ -41,7 +40,6 @@ Start a new Pi session and use `/login`, then check:
 ```sh
 pi list
 pi mcp list
-codegraph --version
 ```
 
-Open `/context`, `/files`, and `/session-breakdown`. A new Mac has no session history to display. Run `codegraph init` yourself in projects you want to index.
+Open `/context`, `/files`, and `/session-breakdown`. A new Mac has no session history to display.

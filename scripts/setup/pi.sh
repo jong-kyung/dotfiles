@@ -26,7 +26,5 @@ pi_stage() {
 
   pi --version
   pi list
-  codegraph --version
-  printf 'Restart Pi. Sign in manually. Run pi mcp list to verify CodeGraph.\n'
-  printf 'Project indexes are opt-in: run codegraph init in each chosen project yourself.\n'
+  printf 'Restart Pi. Sign in manually.\n'
 }
